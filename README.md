@@ -1,0 +1,115 @@
+# INGLU Placement Assignment - Contact Management Web App
+
+![MERN Stack](https://img.shields.io/badge/MERN-Stack-blue?style=for-the-badge&logo=mongodb)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![NodeJS](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+
+
+A full-stack Contact Management Web Application developed as part of the **INGLU Placement Process (Online Assignment)**. This application demonstrates proficiency in the MERN stack (MongoDB, Express, React, Node.js) with a focus on modern, premium UI/UX design and robust API architecture.
+
+## 🌟 Features
+
+*   **Premium Corporate UI**: Features a custom-designed, highly polished interface specifically branded for INGLU with dark/light mode, glassmorphism elements, and smooth Framer Motion animations.
+*   **Full CRUD Functionality**: Create, Read, Update, and Delete contacts effortlessly.
+*   **Real-time Search**: Instantly filter the contact directory by name, email, phone number, or company.
+*   **Favorites System**: Pin key contacts or executives to quickly access them within your network.
+*   **Robust Backend Architecture**: Express server using isolated MVC-style controllers and routes for massive scalability and clean code structure.
+
+---
+
+## 🏗️ Project Architecture
+
+```
+hardik_assignment/
+├── backend/                  # Node.js & Express API
+│   ├── config/               # Database connection logic
+│   ├── controllers/          # Business logic & request handling
+│   ├── models/               # Mongoose schemas (Contact)
+│   ├── routes/               # Express routing
+│   ├── server.js             # Entry point
+│   └── package.json
+├── frontend/                 # React & Vite SPA
+│   ├── src/
+│   │   ├── components/       # Reusable UI elements (Cards, Modals)
+│   │   ├── pages/            # Application views
+│   │   ├── services/         # Axios API interceptors
+│   │   └── index.css         # Custom INGLU Design System
+│   └── package.json
+└── README.md
+```
+
+---
+
+## 🚀 Getting Started
+
+Follow these steps to run the complete MERN application locally.
+
+### Prerequisites
+*   [Node.js](https://nodejs.org/) (v16+)
+### 1. Start the Database (MongoDB)
+
+```bash
+# From the root directory
+```
+*(This starts MongoDB on `localhost:27017`)*
+
+### 2. Start the Backend Server
+```bash
+cd backend
+npm install
+
+# Start the development server
+npm run dev
+# OR for production
+npm start
+```
+*(The API will run on `http://localhost:5000`)*
+
+### 3. Start the Frontend Client
+Open a new terminal window:
+```bash
+cd frontend
+npm install
+
+# Start the Vite React app
+npm run dev
+```
+*(The UI will be accessible at `http://localhost:5173`)*
+
+---
+
+## 🌐 API Endpoints
+
+The backend exposes the following RESTful endpoints under `/api/contacts`:
+
+| Method | Endpoint | Description |
+| :--- | :--- | :--- |
+| `GET` | `/` | Fetch all contacts (accepts `?search=` and `?favorite=true`) |
+| `GET` | `/:id` | Fetch a single contact by ID |
+| `POST` | `/` | Add a new contact to the directory |
+| `PUT` | `/:id` | Update an existing contact |
+| `DELETE`| `/:id` | Remove a contact from the directory |
+
+---
+
+## 💻 Tech Stack
+
+**Frontend:**
+*   React 18
+*   Vite
+*   Axios
+*   Framer Motion (Animations)
+*   Lucide React (Icons)
+*   React Hot Toast (Notifications)
+*   Vanilla CSS (Custom Design System)
+
+**Backend:**
+*   Node.js
+*   Express.js
+*   MongoDB
+*   Mongoose (ODM)
+*   Cors
+
+---
+*Developed for INGLU Placement Assignment - Deadline: 26th March 2026*
+#
